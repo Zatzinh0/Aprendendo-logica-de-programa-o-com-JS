@@ -1,0 +1,23 @@
+// Programa simples de verificação de acesso
+// O objetivo é permitir acesso apenas se a pessoa tiver 18 anos ou mais
+// e se o nome digitado for "Marcos".
+
+// pede ao usuário que digite seu nome
+let nome = prompt("Digite seu nome: ")
+
+// pede ao usuário que digite sua idade
+let idade = prompt("Digite sua idade: ")
+
+// verifica duas condições ao mesmo tempo:
+// 1. se a idade é maior ou igual a 18
+// 2. se o nome digitado é exatamente "Marcos"
+if (idade >= 18 && nome === "Marcos") {
+
+    // se as duas condições forem verdadeiras, o acesso é liberado
+    alert("Bem vindo mestre Marcos!")
+
+} else {
+
+    // se alguma das condições for falsa, o acesso é negado
+    alert("Desculpe, você não tem acesso a este conteúdo.")
+}
